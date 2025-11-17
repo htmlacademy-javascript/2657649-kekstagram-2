@@ -1,7 +1,7 @@
 # Личный проект «Кекстаграм»
 
-* Студент: [Анастасия Дрозд](https://up.htmlacademy.ru/javascript-individual/2/user/2657649).
-* Наставник: `Неизвестно`.
+* Студент: [Анастасия Дрозд](https://up.htmlacademy.ru/javascript-individual/2/user/2657649)
+* Наставник: [Анастасия Гущина](https://htmlacademy.ru/profile/vanastasiya)
 
 ---
 
